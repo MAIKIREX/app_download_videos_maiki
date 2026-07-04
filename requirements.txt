@@ -1,0 +1,13 @@
+# Core dependencies
+yt-dlp>=2024.1.1
+yt-dlp-ejs>=0.8.0        # Resuelve los "n challenge" de YouTube (requiere Node.js instalado)
+requests>=2.31.0
+
+# Additional utilities
+colorama>=0.4.6          # Para colores en consola
+tqdm>=4.66.1             # Para barras de progreso mejoradas
+python-dotenv>=1.0.0     # Para variables de entorno
+
+# Development dependencies
+pytest>=7.4.3            # Para pruebas
+pytest-cov>=4.1.0        # Cobertura de pruebas
